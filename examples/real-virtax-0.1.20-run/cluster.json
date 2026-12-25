@@ -1,0 +1,225 @@
+{
+  "baseline": {
+    "utc": "2026-12-25T04:07:41.814Z",
+    "rows": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "states": [],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "smoke": {
+    "utc": "2026-12-25T04:09:16.594Z",
+    "rows": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "states": [],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "checkout-loaded": {
+    "utc": "2026-12-25T04:09:37.491Z",
+    "rows": {
+      "machine": 1,
+      "point": 0,
+      "disk": 2,
+      "network": 1,
+      "frozen": 0
+    },
+    "states": [
+      {
+        "id": "machine-source",
+        "phase": "running",
+        "wanted": "running",
+        "devices": [
+          {
+            "name": "boot",
+            "kind": "block",
+            "disk": "disk-source-boot"
+          },
+          {
+            "name": "data",
+            "kind": "block",
+            "disk": "disk-source-data",
+            "mountAt": "/data"
+          },
+          {
+            "name": "eth0",
+            "kind": "net",
+            "egress": false
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "checkout-point": {
+    "utc": "2026-12-25T04:09:41.950Z",
+    "rows": {
+      "machine": 1,
+      "point": 1,
+      "disk": 4,
+      "network": 2,
+      "frozen": 2
+    },
+    "states": [
+      {
+        "id": "machine-source",
+        "phase": "running",
+        "wanted": "running",
+        "devices": [
+          {
+            "name": "boot",
+            "kind": "block",
+            "disk": "disk-source-boot"
+          },
+          {
+            "name": "data",
+            "kind": "block",
+            "disk": "disk-source-data",
+            "mountAt": "/data"
+          },
+          {
+            "name": "eth0",
+            "kind": "net",
+            "egress": false
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "checkout": {
+    "utc": "2026-12-25T04:13:39.480Z",
+    "rows": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "states": [],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "closing": {
+    "utc": "2026-12-25T04:13:41.624Z",
+    "rows": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "states": [],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  },
+  "final": {
+    "utc": "2026-12-25T04:13:44.039Z",
+    "rows": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "states": [],
+    "nodes": [
+      {
+        "kind": "control",
+        "held": false
+      },
+      {
+        "kind": "worker",
+        "health": "alive",
+        "membership": "serving",
+        "placement": "included",
+        "pool": 68719476736,
+        "held": false
+      }
+    ]
+  }
+}

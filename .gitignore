@@ -1,0 +1,17 @@
+node_modules/
+runs/
+*.sqlite*
+*.sock
+.virtax-state/
+cluster.toml
+*.cast
+*.mp4
+.env*
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+*.pem
+*.key
+api-key
+.npmrc

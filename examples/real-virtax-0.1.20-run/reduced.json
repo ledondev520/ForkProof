@@ -1,0 +1,20 @@
+{
+  "request": "cart-17",
+  "branches": {
+    "A": [
+      "probe",
+      "deliver"
+    ],
+    "B": [
+      "drop",
+      "legacy"
+    ],
+    "C": [
+      "drop",
+      "probe",
+      "safe"
+    ]
+  },
+  "samples": 2,
+  "maxTrials": 24
+}

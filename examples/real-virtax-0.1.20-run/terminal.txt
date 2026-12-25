@@ -1,0 +1,91 @@
+LIVE VIRTAX 0.1.20
+run checkout-live
+cluster | verified 0.1.20
+committed | waiting | units 9 | nonce process-original
+point ready point-cut
+fork | A | nonce process-original | reply pending-1
+storage | disk-A-boot | disk-A-data | network-A
+A | machine-A | delivered | units 9 | consistent
+fork | B | nonce process-original | reply pending-1
+B | machine-B | duplicated | units 8 | at-most-once, logical-conservation
+fork | C | nonce process-original | reply pending-1
+C | machine-C | recovered | units 9 | consistent
+cold | machine-cold | idle | units 9 | new nonce process-cold | pending 0 | consistent
+trial 1 | duplicated
+trial 2 | duplicated
+trial 3 | duplicated
+trial 4 | duplicated
+trial 5 | invalid ordering
+trial 6 | invalid ordering
+trial 7 | duplicated
+trial 8 | duplicated
+trial 9 | invalid ordering
+trial 10 | invalid ordering
+trial 11 | lost
+trial 12 | lost
+trial 13 | duplicated
+trial 14 | duplicated
+trial 15 | invalid ordering
+trial 16 | invalid ordering
+trial 17 | lost
+trial 18 | lost
+suffix drop -> legacy | samples 18
+source | waiting | units 9 | unchanged checks 24
+inventory empty
+# ForkProof · PASS
+
+Virtax 0.1.20 · live control plane
+
+Run `checkout-live` · request `cart-17`
+
+| Path | State | Units | Effects | Invariant violations |
+| --- | --- | ---: | ---: | --- |
+| A | delivered | 9 | 1 | none |
+| B | duplicated | 8 | 2 | at-most-once, logical-conservation |
+| C | recovered | 9 | 1 | none |
+| cold | idle | 9 | 1 | none |
+| source | waiting | 9 | 1 | none |
+
+Waiting nonce `process-original` · queue `pending-1` · source checks 24.
+
+Stable, 1-minimal suffix `drop → legacy` · 18 samples across 9 candidates. No global optimality claim.
+
+Cleanup verified · zero resources.
+
+Milliseconds from capture to ready and from each branch allocation to probe
+
+```json
+{
+  "branches": {
+    "A": 3834,
+    "B": 3579,
+    "C": 3925,
+    "cold": 4793,
+    "trial1": 3659,
+    "trial2": 3731,
+    "trial3": 4285,
+    "trial4": 4078,
+    "trial5": 3739,
+    "trial6": 4423,
+    "trial7": 3949,
+    "trial8": 3757,
+    "trial9": 3932,
+    "trial10": 3941,
+    "trial11": 4316,
+    "trial12": 3835,
+    "trial13": 3932,
+    "trial14": 4496,
+    "trial15": 4261,
+    "trial16": 4050,
+    "trial17": 3668,
+    "trial18": 3655
+  },
+  "captureToReady": 1550
+}
+```
+
+Replay from the repository root (path updated for this archive)
+
+```sh
+node src/main.ts real examples/real-virtax-0.1.20-run/reduced.json
+```

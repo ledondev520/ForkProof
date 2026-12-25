@@ -1,0 +1,273 @@
+{
+  "checkout": {
+    "verified": {
+      "profile": "checkout",
+      "objectsCreatedAndReleased": {
+        "network": 23,
+        "disk": 46,
+        "machine": 23,
+        "point": 1
+      },
+      "readyFrozenDisks": 2,
+      "guestsEgressDisabled": 23,
+      "distinctNetworkPerGuest": true,
+      "independentSDKZero": true,
+      "initialRAMMatched": 21,
+      "pointCount": 1,
+      "sourceChecks": 24,
+      "sourceUnchanged": true,
+      "coldPreservesLedgerOnly": true,
+      "trialFirstCreateThroughLastRemovalSeconds": 187.505,
+      "cutToPointMs": 1550,
+      "fullWallSeconds": 260.296,
+      "trialCount": 18,
+      "attemptCount": 9,
+      "oneMinimal": true
+    },
+    "firstInitAttempts": 1,
+    "firstInitMs": 1726,
+    "memoryLayerBytes": 225005568,
+    "bootDiskReadyByLiveSDK": true,
+    "inventoryWithPoint": {
+      "machine": 1,
+      "point": 1,
+      "disk": 4,
+      "network": 2,
+      "frozen": 2
+    },
+    "afterCleanup": {
+      "machine": 0,
+      "point": 0,
+      "disk": 0,
+      "network": 0,
+      "frozen": 0
+    },
+    "candidateChecks": [
+      {
+        "candidate": 1,
+        "events": [
+          "probe",
+          "drop",
+          "probe",
+          "legacy",
+          "probe"
+        ],
+        "observed": [
+          "duplicate",
+          "duplicate"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 21.191
+      },
+      {
+        "candidate": 2,
+        "events": [
+          "drop",
+          "probe",
+          "legacy",
+          "probe"
+        ],
+        "observed": [
+          "duplicate",
+          "duplicate"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 22.317
+      },
+      {
+        "candidate": 3,
+        "events": [
+          "probe",
+          "legacy",
+          "probe"
+        ],
+        "observed": [
+          "invalid",
+          "invalid"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 20.519
+      },
+      {
+        "candidate": 4,
+        "events": [
+          "drop",
+          "legacy",
+          "probe"
+        ],
+        "observed": [
+          "duplicate",
+          "duplicate"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 20.406
+      },
+      {
+        "candidate": 5,
+        "events": [
+          "legacy",
+          "probe"
+        ],
+        "observed": [
+          "invalid",
+          "invalid"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 20.33
+      },
+      {
+        "candidate": 6,
+        "events": [
+          "drop",
+          "probe"
+        ],
+        "observed": [
+          "different",
+          "different"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 20.51
+      },
+      {
+        "candidate": 7,
+        "events": [
+          "drop",
+          "legacy"
+        ],
+        "observed": [
+          "duplicate",
+          "duplicate"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 21.581
+      },
+      {
+        "candidate": 8,
+        "events": [
+          "legacy"
+        ],
+        "observed": [
+          "invalid",
+          "invalid"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 20.187
+      },
+      {
+        "candidate": 9,
+        "events": [
+          "drop"
+        ],
+        "observed": [
+          "different",
+          "different"
+        ],
+        "secondsFromFirstNetworkCreateThroughSecondNetworkRemoval": 18.228
+      }
+    ]
+  },
+  "host": {
+    "kernel": "7.0.0",
+    "virtax_host": "0.1.20",
+    "abi": 2,
+    "poolBytes": 68719476736,
+    "nested": true
+  },
+  "controller": {
+    "start": "2026-12-25T04:09:16.604+00:00",
+    "end": "2026-12-25T04:13:36.902+00:00",
+    "wallSeconds": 260.296,
+    "exitCode": 0
+  },
+  "storage": {
+    "utc": "2026-12-25T04:09:50.762Z",
+    "rows": [
+      {
+        "id": "disk-source-boot",
+        "ready": true,
+        "name": "checkout-live-source-boot",
+        "frozen": false,
+        "size": "10737418240"
+      },
+      {
+        "id": "disk-source-data",
+        "ready": true,
+        "name": "checkout-live-source-data",
+        "frozen": false,
+        "size": "1073741824"
+      },
+      {
+        "id": "frozen-boot",
+        "ready": true,
+        "frozen": true,
+        "size": "10737418240"
+      },
+      {
+        "id": "frozen-data",
+        "ready": true,
+        "frozen": true,
+        "size": "1073741824"
+      }
+    ],
+    "points": [
+      {
+        "id": "point-cut",
+        "ready": true,
+        "disks": {
+          "boot": "frozen-boot",
+          "data": "frozen-data"
+        }
+      }
+    ]
+  },
+  "outerCleanup": {
+    "finalInventoryUTC": "2026-12-25T04:13:44.039Z",
+    "verifiedBeforeDelete": true,
+    "deleteRequestUTC": "2026-12-25T04:13:49.027Z",
+    "deleteCompletedUTC": "2026-12-25T04:14:45.163Z",
+    "deleteExit": 0,
+    "postDelete": [
+      {
+        "utc": "2026-12-25T04:14:48.492Z",
+        "delta": {
+          "instances": 0,
+          "disks": 0,
+          "staticAddresses": 0,
+          "ephemeral": 0,
+          "pending": 0
+        }
+      },
+      {
+        "utc": "2026-12-25T04:14:54.945Z",
+        "delta": {
+          "instances": 0,
+          "disks": 0,
+          "staticAddresses": 0,
+          "ephemeral": 0,
+          "pending": 0
+        }
+      },
+      {
+        "utc": "2026-12-25T04:15:01.380Z",
+        "delta": {
+          "instances": 0,
+          "disks": 0,
+          "staticAddresses": 0,
+          "ephemeral": 0,
+          "pending": 0
+        }
+      },
+      {
+        "utc": "2026-12-25T04:16:48.623Z",
+        "delta": {
+          "instances": 0,
+          "disks": 0,
+          "staticAddresses": 0,
+          "ephemeral": 0,
+          "pending": 0
+        }
+      }
+    ],
+    "independent": {
+      "checkedUTC": "2026-12-25T04:15:17.780Z",
+      "matchesBaseline": {
+        "instances": true,
+        "disks": true,
+        "addresses": true,
+        "operations": true
+      }
+    }
+  }
+}

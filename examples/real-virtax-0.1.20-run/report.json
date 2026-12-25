@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "mode": "virtax",
+  "target": "0.1.20",
+  "scenario": {
+    "request": "cart-17",
+    "branches": {"A": ["probe", "deliver"], "B": ["probe", "drop", "probe", "legacy", "probe"], "C": ["drop", "probe", "safe"]},
+    "samples": 2,
+    "maxTrials": 24
+  },
+  "journal": {
+    "tag": "checkout-live",
+    "entries": [
+      {"scope": "source", "kind": "network", "name": "checkout-live-source-net", "id": "network-source", "removed": true},
+      {"scope": "source", "kind": "disk", "name": "checkout-live-source-boot", "id": "disk-source-boot", "removed": true},
+      {"scope": "source", "kind": "disk", "name": "checkout-live-source-data", "id": "disk-source-data", "removed": true},
+      {"scope": "source", "kind": "machine", "name": "checkout-live-source-vm", "id": "machine-source", "removed": true},
+      {"scope": "cut", "kind": "point", "name": "checkout-live-cut-base", "id": "point-cut", "removed": true},
+      {"scope": "A", "kind": "network", "name": "checkout-live-A-net", "id": "network-A", "removed": true},
+      {"scope": "A", "kind": "disk", "name": "checkout-live-A-boot", "id": "disk-A-boot", "removed": true},
+      {"scope": "A", "kind": "disk", "name": "checkout-live-A-data", "id": "disk-A-data", "removed": true},
+      {"scope": "A", "kind": "machine", "name": "checkout-live-A-vm", "id": "machine-A", "removed": true},
+      {"scope": "B", "kind": "network", "name": "checkout-live-B-net", "id": "network-B", "removed": true},
+      {"scope": "B", "kind": "disk", "name": "checkout-live-B-boot", "id": "disk-B-boot", "removed": true},
+      {"scope": "B", "kind": "disk", "name": "checkout-live-B-data", "id": "disk-B-data", "removed": true},
+      {"scope": "B", "kind": "machine", "name": "checkout-live-B-vm", "id": "machine-B", "removed": true},
+      {"scope": "C", "kind": "network", "name": "checkout-live-C-net", "id": "network-C", "removed": true},
+      {"scope": "C", "kind": "disk", "name": "checkout-live-C-boot", "id": "disk-C-boot", "removed": true},
+      {"scope": "C", "kind": "disk", "name": "checkout-live-C-data", "id": "disk-C-data", "removed": true},
+      {"scope": "C", "kind": "machine", "name": "checkout-live-C-vm", "id": "machine-C", "removed": true},
+      {"scope": "cold", "kind": "network", "name": "checkout-live-cold-net", "id": "network-cold", "removed": true},
+      {"scope": "cold", "kind": "disk", "name": "checkout-live-cold-boot", "id": "disk-cold-boot", "removed": true},
+      {"scope": "cold", "kind": "disk", "name": "checkout-live-cold-data", "id": "disk-cold-data", "removed": true},
+      {"scope": "cold", "kind": "machine", "name": "checkout-live-cold-vm", "id": "machine-cold", "removed": true},
+      {"scope": "trial1", "kind": "network", "name": "checkout-live-trial1-net", "id": "network-trial1", "removed": true},
+      {"scope": "trial1", "kind": "disk", "name": "checkout-live-trial1-boot", "id": "disk-trial1-boot", "removed": true},
+      {"scope": "trial1", "kind": "disk", "name": "checkout-live-trial1-data", "id": "disk-trial1-data", "removed": true},
+      {"scope": "trial1", "kind": "machine", "name": "checkout-live-trial1-vm", "id": "machine-trial1", "removed": true},
+      {"scope": "trial2", "kind": "network", "name": "checkout-live-trial2-net", "id": "network-trial2", "removed": true},
+      {"scope": "trial2", "kind": "disk", "name": "checkout-live-trial2-boot", "id": "disk-trial2-boot", "removed": true},
+      {"scope": "trial2", "kind": "disk", "name": "checkout-live-trial2-data", "id": "disk-trial2-data", "removed": true},
+      {"scope": "trial2", "kind": "machine", "name": "checkout-live-trial2-vm", "id": "machine-trial2", "removed": true},
+      {"scope": "trial3", "kind": "network", "name": "checkout-live-trial3-net", "id": "network-trial3", "removed": true},
+      {"scope": "trial3", "kind": "disk", "name": "checkout-live-trial3-boot", "id": "disk-trial3-boot", "removed": true},
+      {"scope": "trial3", "kind": "disk", "name": "checkout-live-trial3-data", "id": "disk-trial3-data", "removed": true},
+      {"scope": "trial3", "kind": "machine", "name": "checkout-live-trial3-vm", "id": "machine-trial3", "removed": true},
+      {"scope": "trial4", "kind": "network", "name": "checkout-live-trial4-net", "id": "network-trial4", "removed": true},
+      {"scope": "trial4", "kind": "disk", "name": "checkout-live-trial4-boot", "id": "disk-trial4-boot", "removed": true},
+      {"scope": "trial4", "kind": "disk", "name": "checkout-live-trial4-data", "id": "disk-trial4-data", "removed": true},
+      {"scope": "trial4", "kind": "machine", "name": "checkout-live-trial4-vm", "id": "machine-trial4", "removed": true},
+      {"scope": "trial5", "kind": "network", "name": "checkout-live-trial5-net", "id": "network-trial5", "removed": true},
+      {"scope": "trial5", "kind": "disk", "name": "checkout-live-trial5-boot", "id": "disk-trial5-boot", "removed": true},
+      {"scope": "trial5", "kind": "disk", "name": "checkout-live-trial5-data", "id": "disk-trial5-data", "removed": true},
+      {"scope": "trial5", "kind": "machine", "name": "checkout-live-trial5-vm", "id": "machine-trial5", "removed": true},
+      {"scope": "trial6", "kind": "network", "name": "checkout-live-trial6-net", "id": "network-trial6", "removed": true},
+      {"scope": "trial6", "kind": "disk", "name": "checkout-live-trial6-boot", "id": "disk-trial6-boot", "removed": true},
+      {"scope": "trial6", "kind": "disk", "name": "checkout-live-trial6-data", "id": "disk-trial6-data", "removed": true},
+      {"scope": "trial6", "kind": "machine", "name": "checkout-live-trial6-vm", "id": "machine-trial6", "removed": true},
+      {"scope": "trial7", "kind": "network", "name": "checkout-live-trial7-net", "id": "network-trial7", "removed": true},
+      {"scope": "trial7", "kind": "disk", "name": "checkout-live-trial7-boot", "id": "disk-trial7-boot", "removed": true},
+      {"scope": "trial7", "kind": "disk", "name": "checkout-live-trial7-data", "id": "disk-trial7-data", "removed": true},
+      {"scope": "trial7", "kind": "machine", "name": "checkout-live-trial7-vm", "id": "machine-trial7", "removed": true},
+      {"scope": "trial8", "kind": "network", "name": "checkout-live-trial8-net", "id": "network-trial8", "removed": true},
+      {"scope": "trial8", "kind": "disk", "name": "checkout-live-trial8-boot", "id": "disk-trial8-boot", "removed": true},
+      {"scope": "trial8", "kind": "disk", "name": "checkout-live-trial8-data", "id": "disk-trial8-data", "removed": true},
+      {"scope": "trial8", "kind": "machine", "name": "checkout-live-trial8-vm", "id": "machine-trial8", "removed": true},
+      {"scope": "trial9", "kind": "network", "name": "checkout-live-trial9-net", "id": "network-trial9", "removed": true},
+      {"scope": "trial9", "kind": "disk", "name": "checkout-live-trial9-boot", "id": "disk-trial9-boot", "removed": true},
+      {"scope": "trial9", "kind": "disk", "name": "checkout-live-trial9-data", "id": "disk-trial9-data", "removed": true},
+      {"scope": "trial9", "kind": "machine", "name": "checkout-live-trial9-vm", "id": "machine-trial9", "removed": true},
+      {"scope": "trial10", "kind": "network", "name": "checkout-live-trial10-net", "id": "network-trial10", "removed": true},
+      {"scope": "trial10", "kind": "disk", "name": "checkout-live-trial10-boot", "id": "disk-trial10-boot", "removed": true},
+      {"scope": "trial10", "kind": "disk", "name": "checkout-live-trial10-data", "id": "disk-trial10-data", "removed": true},
+      {"scope": "trial10", "kind": "machine", "name": "checkout-live-trial10-vm", "id": "machine-trial10", "removed": true},
+      {"scope": "trial11", "kind": "network", "name": "checkout-live-trial11-net", "id": "network-trial11", "removed": true},
+      {"scope": "trial11", "kind": "disk", "name": "checkout-live-trial11-boot", "id": "disk-trial11-boot", "removed": true},
+      {"scope": "trial11", "kind": "disk", "name": "checkout-live-trial11-data", "id": "disk-trial11-data", "removed": true},
+      {"scope": "trial11", "kind": "machine", "name": "checkout-live-trial11-vm", "id": "machine-trial11", "removed": true},
+      {"scope": "trial12", "kind": "network", "name": "checkout-live-trial12-net", "id": "network-trial12", "removed": true},
+      {"scope": "trial12", "kind": "disk", "name": "checkout-live-trial12-boot", "id": "disk-trial12-boot", "removed": true},
+      {"scope": "trial12", "kind": "disk", "name": "checkout-live-trial12-data", "id": "disk-trial12-data", "removed": true},
+      {"scope": "trial12", "kind": "machine", "name": "checkout-live-trial12-vm", "id": "machine-trial12", "removed": true},
+      {"scope": "trial13", "kind": "network", "name": "checkout-live-trial13-net", "id": "network-trial13", "removed": true},
+      {"scope": "trial13", "kind": "disk", "name": "checkout-live-trial13-boot", "id": "disk-trial13-boot", "removed": true},
+      {"scope": "trial13", "kind": "disk", "name": "checkout-live-trial13-data", "id": "disk-trial13-data", "removed": true},
+      {"scope": "trial13", "kind": "machine", "name": "checkout-live-trial13-vm", "id": "machine-trial13", "removed": true},
+      {"scope": "trial14", "kind": "network", "name": "checkout-live-trial14-net", "id": "network-trial14", "removed": true},
+      {"scope": "trial14", "kind": "disk", "name": "checkout-live-trial14-boot", "id": "disk-trial14-boot", "removed": true},
+      {"scope": "trial14", "kind": "disk", "name": "checkout-live-trial14-data", "id": "disk-trial14-data", "removed": true},
+      {"scope": "trial14", "kind": "machine", "name": "checkout-live-trial14-vm", "id": "machine-trial14", "removed": true},
+      {"scope": "trial15", "kind": "network", "name": "checkout-live-trial15-net", "id": "network-trial15", "removed": true},
+      {"scope": "trial15", "kind": "disk", "name": "checkout-live-trial15-boot", "id": "disk-trial15-boot", "removed": true},
+      {"scope": "trial15", "kind": "disk", "name": "checkout-live-trial15-data", "id": "disk-trial15-data", "removed": true},
+      {"scope": "trial15", "kind": "machine", "name": "checkout-live-trial15-vm", "id": "machine-trial15", "removed": true},
+      {"scope": "trial16", "kind": "network", "name": "checkout-live-trial16-net", "id": "network-trial16", "removed": true},
+      {"scope": "trial16", "kind": "disk", "name": "checkout-live-trial16-boot", "id": "disk-trial16-boot", "removed": true},
+      {"scope": "trial16", "kind": "disk", "name": "checkout-live-trial16-data", "id": "disk-trial16-data", "removed": true},
+      {"scope": "trial16", "kind": "machine", "name": "checkout-live-trial16-vm", "id": "machine-trial16", "removed": true},
+      {"scope": "trial17", "kind": "network", "name": "checkout-live-trial17-net", "id": "network-trial17", "removed": true},
+      {"scope": "trial17", "kind": "disk", "name": "checkout-live-trial17-boot", "id": "disk-trial17-boot", "removed": true},
+      {"scope": "trial17", "kind": "disk", "name": "checkout-live-trial17-data", "id": "disk-trial17-data", "removed": true},
+      {"scope": "trial17", "kind": "machine", "name": "checkout-live-trial17-vm", "id": "machine-trial17", "removed": true},
+      {"scope": "trial18", "kind": "network", "name": "checkout-live-trial18-net", "id": "network-trial18", "removed": true},
+      {"scope": "trial18", "kind": "disk", "name": "checkout-live-trial18-boot", "id": "disk-trial18-boot", "removed": true},
+      {"scope": "trial18", "kind": "disk", "name": "checkout-live-trial18-data", "id": "disk-trial18-data", "removed": true},
+      {"scope": "trial18", "kind": "machine", "name": "checkout-live-trial18-vm", "id": "machine-trial18", "removed": true}
+    ],
+    "frozen": ["frozen-boot", "frozen-data"],
+    "recovered": []
+  },
+  "passed": true,
+  "timingsMs": {
+    "branches": {
+      "A": 3834,
+      "B": 3579,
+      "C": 3925,
+      "cold": 4793,
+      "trial1": 3659,
+      "trial2": 3731,
+      "trial3": 4285,
+      "trial4": 4078,
+      "trial5": 3739,
+      "trial6": 4423,
+      "trial7": 3949,
+      "trial8": 3757,
+      "trial9": 3932,
+      "trial10": 3941,
+      "trial11": 4316,
+      "trial12": 3835,
+      "trial13": 3932,
+      "trial14": 4496,
+      "trial15": 4261,
+      "trial16": 4050,
+      "trial17": 3668,
+      "trial18": 3655
+    },
+    "captureToReady": 1550
+  },
+  "paths": {
+    "A": {
+      "scope": "A",
+      "events": ["probe", "deliver"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "deliver", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "delivered", "reply": {"n": 1, "request": "cart-17", "remaining": 9}, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-A",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "delivered", "reply": {"n": 1, "request": "cart-17", "remaining": 9}, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    },
+    "B": {
+      "scope": "B",
+      "events": ["probe", "drop", "probe", "legacy", "probe"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-B",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    "C": {
+      "scope": "C",
+      "events": ["drop", "probe", "safe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "safe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "recovered", "reply": {"n": 1, "request": "cart-17", "remaining": 9}, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-C",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "recovered", "reply": {"n": 1, "request": "cart-17", "remaining": 9}, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    },
+    "cold": {
+      "scope": "cold",
+      "events": [],
+      "trace": [],
+      "vm": "machine-cold",
+      "initial": {"nonce": "process-cold", "seq_counter": 0, "pending": [], "phase": "idle", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-cold", "seq_counter": 0, "pending": [], "phase": "idle", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    }
+  },
+  "trials": [
+    {
+      "scope": "trial1",
+      "events": ["probe", "drop", "probe", "legacy", "probe"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial1",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial2",
+      "events": ["probe", "drop", "probe", "legacy", "probe"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial2",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial3",
+      "events": ["drop", "probe", "legacy", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial3",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial4",
+      "events": ["drop", "probe", "legacy", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial4",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial5",
+      "events": ["probe", "legacy", "probe"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial5",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 1
+    },
+    {
+      "scope": "trial6",
+      "events": ["probe", "legacy", "probe"],
+      "trace": [
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial6",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 1
+    },
+    {
+      "scope": "trial7",
+      "events": ["drop", "legacy", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial7",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial8",
+      "events": ["drop", "legacy", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial8",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial9",
+      "events": ["legacy", "probe"],
+      "trace": [],
+      "vm": "machine-trial9",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 0
+    },
+    {
+      "scope": "trial10",
+      "events": ["legacy", "probe"],
+      "trace": [],
+      "vm": "machine-trial10",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 0
+    },
+    {
+      "scope": "trial11",
+      "events": ["drop", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial11",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    },
+    {
+      "scope": "trial12",
+      "events": ["drop", "probe"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "probe", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial12",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    },
+    {
+      "scope": "trial13",
+      "events": ["drop", "legacy"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial13",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial14",
+      "events": ["drop", "legacy"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}},
+        {"event": "legacy", "state": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial14",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 3, "pending": [], "phase": "duplicated", "reply": {"n": 2, "request": "cart-17", "remaining": 8}, "units": 8, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}, {"n": 2, "request": "cart-17", "remaining": 8}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": ["at-most-once", "logical-conservation"]
+    },
+    {
+      "scope": "trial15",
+      "events": ["legacy"],
+      "trace": [],
+      "vm": "machine-trial15",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 0
+    },
+    {
+      "scope": "trial16",
+      "events": ["legacy"],
+      "trace": [],
+      "vm": "machine-trial16",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "invalidAt": 0
+    },
+    {
+      "scope": "trial17",
+      "events": ["drop"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial17",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    },
+    {
+      "scope": "trial18",
+      "events": ["drop"],
+      "trace": [
+        {"event": "drop", "state": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]}}
+      ],
+      "vm": "machine-trial18",
+      "initial": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "final": {"nonce": "process-original", "seq_counter": 2, "pending": [], "phase": "lost", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+      "violations": []
+    }
+  ],
+  "sourceChecks": 24,
+  "cleanup": {"remaining": [], "unresolved": [], "clean": true},
+  "error": null,
+  "cut": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+  "reduction": {
+    "events": ["drop", "legacy"],
+    "attempts": [
+      {"events": ["probe", "drop", "probe", "legacy", "probe"], "samples": ["duplicate", "duplicate"], "stable": true},
+      {"events": ["drop", "probe", "legacy", "probe"], "samples": ["duplicate", "duplicate"], "stable": true},
+      {"events": ["probe", "legacy", "probe"], "samples": ["invalid", "invalid"], "stable": false},
+      {"events": ["drop", "legacy", "probe"], "samples": ["duplicate", "duplicate"], "stable": true},
+      {"events": ["legacy", "probe"], "samples": ["invalid", "invalid"], "stable": false},
+      {"events": ["drop", "probe"], "samples": ["different", "different"], "stable": false},
+      {"events": ["drop", "legacy"], "samples": ["duplicate", "duplicate"], "stable": true},
+      {"events": ["legacy"], "samples": ["invalid", "invalid"], "stable": false},
+      {"events": ["drop"], "samples": ["different", "different"], "stable": false}
+    ],
+    "count": 18,
+    "oneMinimal": true
+  },
+  "source": {"nonce": "process-original", "seq_counter": 1, "pending": [{"pending_reply_id": "pending-1", "receipt": {"n": 1, "request": "cart-17", "remaining": 9}}], "phase": "waiting", "reply": null, "units": 9, "orders": [{"n": 1, "request": "cart-17", "remaining": 9}], "responses": [{"request": "cart-17", "n": 1}]},
+  "samples": {"attempted": 22, "completed": 16, "invalid": 6, "interrupted": 0, "duplicate": 9}
+}

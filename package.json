@@ -1,0 +1,21 @@
+{
+  "name": "forkproof",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "test": "bash ops/test.sh",
+    "demo:sim": "node src/main.ts simulate",
+    "demo": "node src/main.ts simulate",
+    "evidence": "node ops/evidence.mjs",
+    "real": "node src/main.ts real"
+  },
+  "dependencies": {
+    "virtax": "0.1.20"
+  },
+  "description": "Fork one live checkout, isolate a duplicate sale, and shrink its failing retry sequence."
+}
